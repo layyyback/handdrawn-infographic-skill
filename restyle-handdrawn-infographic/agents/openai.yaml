@@ -1,0 +1,5 @@
+interface:
+  display_name: "Hand-drawn Infographic Restyler"
+  short_description: "Restyle infographics while preserving text and structure"
+  default_prompt: "Use $restyle-handdrawn-infographic to restyle this infographic while preserving every word and relationship."
+  brand_color: "#F45A16"

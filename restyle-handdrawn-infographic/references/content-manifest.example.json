@@ -1,0 +1,55 @@
+{
+  "mode": "content_preserving",
+  "canvas": {
+    "width": 1536,
+    "height": 1024,
+    "aspect": "3:2"
+  },
+  "diagram_type": "pipeline",
+  "visual_goal": "Make the page feel like a warm hand-drawn editorial explainer while preserving all information.",
+  "text_blocks": [
+    {
+      "id": "title",
+      "role": "title",
+      "region": "top center",
+      "text": "AI 负责跑，人握方向盘和刹车"
+    },
+    {
+      "id": "human",
+      "role": "node",
+      "region": "upper center",
+      "text": "人：定目标 · 拍板 · 验收 · 对接"
+    },
+    {
+      "id": "roles",
+      "role": "pipeline labels",
+      "region": "middle",
+      "text": "产品 → 技术 → 开发 → 测试"
+    }
+  ],
+  "nodes": [
+    {"id": "human", "label": "人", "kind": "decision"},
+    {"id": "product", "label": "产品", "kind": "agent"},
+    {"id": "tech", "label": "技术", "kind": "agent"},
+    {"id": "dev", "label": "开发", "kind": "agent"},
+    {"id": "test", "label": "测试", "kind": "agent"}
+  ],
+  "edges": [
+    ["human", "product"],
+    ["product", "tech"],
+    ["tech", "dev"],
+    ["dev", "test"]
+  ],
+  "groups": [
+    {"label": "AI 执行链", "members": ["product", "tech", "dev", "test"]}
+  ],
+  "must_keep": [
+    "human remains above the agent pipeline",
+    "all arrows point left to right after the human decision node"
+  ],
+  "may_change": [
+    "corner decorations",
+    "exact icon poses",
+    "minor spacing"
+  ]
+}
