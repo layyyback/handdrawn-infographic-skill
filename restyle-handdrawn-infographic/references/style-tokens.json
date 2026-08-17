@@ -1,6 +1,6 @@
 {
-  "version": "1.0.0",
-  "visual_thesis": "Warm editorial hand-drawing: human judgment at the center, AI agents orbiting as capable tools.",
+  "version": "1.1.0",
+  "visual_thesis": "Warm editorial hand-drawing where small people physically act out how humans decide, coordinate, and supervise AI agents.",
   "palette": {
     "paper": "#F8F3EC",
     "ink": "#1C1A19",
@@ -51,6 +51,20 @@
     "vendor_logos": false,
     "fills": "mostly paper; orange only on a key fragment",
     "faces": "optional, simple dot eyes and one curved mouth"
+  },
+  "character_system": {
+    "required_unless_user_forbids": true,
+    "visual_weight_ratio": [0.2, 0.35],
+    "content_preserving_vignettes": [2, 4],
+    "dense_page_minimum_vignettes": 1,
+    "cover_dominant_humans": 1,
+    "cover_supporting_agents": [4, 8],
+    "new_series_page_minimum_vignettes": 2,
+    "head_to_standing_height_ratio": 0.25,
+    "pose_variety": ["standing", "seated", "kneeling", "leaning", "reaching", "carrying", "pointing"],
+    "required_action_verbs": ["guide", "choose", "handoff", "review", "build", "test", "connect", "carry", "coordinate"],
+    "generic_standing_mascots": false,
+    "character_as_decoration_only": false
   },
   "texture": {
     "paper_grain": "subtle",

@@ -11,6 +11,11 @@
 
 ## Visual consistency
 
+- [ ] The page includes the required number of meaningful character vignettes for its mode.
+- [ ] Every character performs a content-related action; none is a generic standing mascot.
+- [ ] People interact with the diagram, cards, arrows, props, or decision points instead of floating as stickers.
+- [ ] People and narrative props carry roughly 20-35% of the visual weight unless the page is extremely dense.
+- [ ] With the text mentally hidden, the illustration still communicates action, control, handoff, execution, or review.
 - [ ] Background reads as warm ivory paper, not pure white or beige photography.
 - [ ] Main lines are black, imperfect, rounded, and visibly hand-drawn.
 - [ ] Orange is an accent, not the dominant surface.

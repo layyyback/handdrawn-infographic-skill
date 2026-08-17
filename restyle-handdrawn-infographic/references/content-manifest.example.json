@@ -43,6 +43,24 @@
   "groups": [
     {"label": "AI 执行链", "members": ["product", "tech", "dev", "test"]}
   ],
+  "illustration_plan": [
+    {
+      "scene": "human direction",
+      "characters": "one human manager",
+      "action": "steers and points toward the workflow",
+      "prop": "large steering wheel and small brake pedal",
+      "meaning": "people set direction and retain control",
+      "region": "upper left"
+    },
+    {
+      "scene": "AI execution chain",
+      "characters": "four small agent workers",
+      "action": "carry task cards from product through test",
+      "prop": "cards, dotted route, magnifier",
+      "meaning": "AI agents execute and hand off complete work segments",
+      "region": "middle pipeline"
+    }
+  ],
   "must_keep": [
     "human remains above the agent pipeline",
     "all arrows point left to right after the human decision node"
